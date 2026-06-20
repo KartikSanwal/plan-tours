@@ -9,7 +9,7 @@ function Tours({tours,removeTour}){
             <div className="cards">
                 {
                     tours.map((tour) => {
-                        return<Card {...tour} removeTour={removeTour}></Card>
+                        return<Card {...tour} key={tour.id} removeTour={removeTour}></Card>
                     })
                 }
             </div>
